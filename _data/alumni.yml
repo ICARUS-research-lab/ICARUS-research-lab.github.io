@@ -1,0 +1,25 @@
+# Past lab members, shown as a simple list at the bottom of the People page.
+# Add the newest at the top. "now" is optional (e.g. "Postdoc, University of Oxford").
+# Optional: project (a short line about their work), and paper and paper_url link to a paper or preprint from their time in the lab.
+# People who still have a profile file in _members/ with alumni: true are shown as cards instead.
+
+- name: Regan Mills
+  role: Research Assistant (2023–2026)
+  paper: "Serotonin reuptake inhibition rapidly enhances affect-reward coupling and improves mood over time (bioRxiv, 2026)"
+  paper_url: https://doi.org/10.64898/2026.07.03.736315
+- name: Ilinca Angelescu
+  role: PhD (2020–2023) and Research Assistant (2019–2023)
+- name: Ai Yun Taha
+  role: PhD (2020–2024)
+- name: Jasmine Harju-Seppänen
+  role: PhD, MRC DTP (2021–2024)
+- name: Ze Freeman
+  role: PhD, King's College London MRC DTP (2021–2026)
+- name: Sarah Buhler
+  role: PhD, LIDo DTP (2021–2026)
+- name: Hanwen Deng
+  role: Research Intern (2023–2024)
+  project: Damped linear oscillator models of mood dynamics (paper in preparation)
+- name: Karen Chen
+  role: Research Intern (2023–2024)
+  project: A computational model of how mood biases latent causal inference (paper in preparation)

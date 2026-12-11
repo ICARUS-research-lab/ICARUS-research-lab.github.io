@@ -1,0 +1,65 @@
+# Fine-tuning for the Publications page.
+# The full list loads automatically from OpenAlex (see _config.yml). Use this file to:
+#   selected  – a short curated list shown at the top (also the fallback if OpenAlex is unreachable)
+#   extra     – papers OpenAlex doesn't have yet (in press, new preprints)
+#   hide      – wrong matches or items you don't want listed (DOI or a distinctive bit of the title)
+# Links: give a doi (just the 10.xxxx/... part) or a url. Selected papers without one are
+# linked automatically when the live list finds a paper with the same title.
+
+selected:
+  - title: "Excessive confidence in hypomania arises from mood-biased reward integration, not a global shift in reward expectancy"
+    authors: "Mason L, Woelk S, Eldar E, Rutledge RB"
+    venue: "bioRxiv"
+    year: 2026
+    doi: "10.1101/2024.11.18.624111"
+  - title: "Serotonin reuptake inhibition rapidly enhances affect-reward coupling and improves mood over time"
+    authors: "Mills R, Durand A, Rutledge RB, Mason L"
+    venue: "bioRxiv"
+    year: 2026
+    doi: "10.64898/2026.07.03.736315"
+  - title: "Misperceiving momentum: computational mechanisms of biased striatal reward prediction errors in bipolar disorder"
+    authors: "Moningka H, Mason L"
+    venue: "Biological Psychiatry Global Open Science"
+    year: 2024
+    url: "https://www.bpsgos.org/article/S2667-1743(24)00043-0/fulltext"
+  - title: "Psychological characteristics associated with COVID-19 vaccine hesitancy and resistance in Ireland and the United Kingdom"
+    authors: "Murphy J, … Mason L, … Hyland P"
+    venue: "Nature Communications"
+    year: 2021
+    url: "https://www.nature.com/articles/s41467-020-20226-9"
+  - title: "Delay discounting and under-valuing of recent information predict poorer adherence to social distancing measures during the COVID-19 pandemic"
+    authors: "Lloyd A, … Mason L"
+    venue: "Scientific Reports"
+    year: 2021
+    url: "https://www.nature.com/articles/s41598-021-98772-5"
+  - title: "Mood instability and reward dysregulation — a neurocomputational model of bipolar disorder"
+    authors: "Mason L, Eldar E, Rutledge RB"
+    venue: "JAMA Psychiatry"
+    year: 2017
+    url: "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2656682"
+  - title: "Brain connectivity changes occurring following cognitive behavioural therapy for psychosis predict long-term recovery"
+    authors: "Mason L, Peters E, Williams SC, Kumari V"
+    venue: "Translational Psychiatry"
+    year: 2017
+    url: "https://www.nature.com/articles/tp2016263"
+  - title: "Decision-making and trait impulsivity in bipolar disorder are associated with reduced prefrontal regulation of striatal reward valuation"
+    authors: "Mason L, O'Sullivan N, Montaldi D, Bentall RP, El-Deredy W"
+    venue: "Brain"
+    year: 2014
+    url: "https://academic.oup.com/brain/article/137/8/2346/2848298"
+
+extra: []
+  # - title: "Title of in-press paper"
+  #   authors: "Surname A, Mason L"
+  #   venue: "Journal name"
+  #   year: 2027
+  #   type: article        # or preprint
+  #   url: "https://..."
+
+# These first three are by a different Liam Mason (games and accessibility research).
+hide:
+  - "wheelchair"
+  - "Dash Lane"
+  - "Physically Disabled Players"
+  # - "10.1145/3491102"          # a DOI
+  # - "a distinctive word"       # or a distinctive word from a title

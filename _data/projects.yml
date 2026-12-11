@@ -1,0 +1,117 @@
+# Research themes shown on the Research page and (first line only) on the home page.
+# To add a theme, copy one block (from "- id:" down) and edit it.
+# Keep unpublished findings OUT of this file: describe the question, not the result.
+
+- id: mood-reward
+  title: Mood, reward and bipolar disorder
+  short: Why do mood swings become self-sustaining?
+  summary: >-
+    Our longest-running line of work asks how mood and reward feed into each other.
+    Building on models of mood as the momentum of recent reward prediction errors,
+    we proposed that when momentary mood biases how rewards are perceived too strongly,
+    the loop can drive the escalating cycles of mania and depression. Using model-based
+    fMRI we have shown that striatal prediction errors in bipolar disorder are biased by
+    affective momentum, and that positive mood inflates confidence beyond actual
+    performance. Our current fMRI work tests whether mood shifts striatal coding of
+    prediction errors and confidence, and whether these signatures predict how symptoms unfold.
+  methods: [Computational modelling, Model-based fMRI, Reinforcement learning]
+  studies: ["BI-MODAL fMRI (MRC Clinician Scientist Fellowship)"]
+  preregs:
+    - { label: "BI-MODAL fMRI", url: "https://osf.io/9mryh/" }
+  collaborators: [Robb Rutledge (Yale), Eran Eldar (Hebrew University)]
+  papers:
+    - Mason, Eldar & Rutledge (2017). Mood instability and reward dysregulation — a neuro-computational model of bipolar disorder. JAMA Psychiatry.
+    - Moningka & Mason (2024). Misperceiving momentum. Biological Psychiatry Global Open Science.
+    - Mason, Woelk, Eldar & Rutledge (2026). Excessive confidence in hypomania arises from mood-biased reward integration. bioRxiv.
+
+- id: daily-life
+  title: From moments to months
+  short: Mood and reward in everyday life, measured by smartphone.
+  summary: >-
+    With Robb Rutledge we co-developed The Happiness Project, a smartphone app that
+    pairs short games (reward learning, risk-taking, vigour and future thinking)
+    with brief mood check-ins about everyday goals. More than 20,000 people have contributed
+    data. Because the platform is portable, it is now embedded in longitudinal and
+    interventional studies, letting us ask how mood tracks real-life reward, how
+    medications such as SSRIs change the coupling between mood and reward within days,
+    and whether day-to-day reward dynamics anticipate changes in symptoms.
+  methods: [Smartphone cognitive tasks, Ecological momentary assessment, Hierarchical modelling]
+  studies: [The Happiness Project, "BI-MODAL (MRC Clinician Scientist Fellowship)", COVID-19 Psychological Research Consortium]
+  collaborators: [Robb Rutledge (Yale)]
+  link: https://thehappinessproject.app
+  preregs:
+    - { label: "Early readout of symptom intensification (BI-MODAL)", url: "https://osf.io/zxfpr/" }
+    - { label: "Real-life reward prediction errors and drug effects on mood", url: "https://osf.io/nv3jg/", with: "Robb Rutledge" }
+    - { label: "COVID-19 Psychological Research Consortium", url: "https://osf.io/maqxd/", with: "Richard Bentall, Mark Shevlin" }
+  papers:
+    - Mills, Durand, Rutledge & Mason (2026). Serotonin reuptake inhibition rapidly enhances affect-reward coupling and improves mood over time. bioRxiv.
+    - Lloyd et al. (2021). Delay discounting and under-valuing of recent information predict poorer adherence to social distancing measures during the COVID-19 pandemic. Scientific Reports.
+    - Murphy, Mason et al. (2021). Psychological characteristics associated with COVID-19 vaccine hesitancy and resistance in Ireland and the United Kingdom. Nature Communications.
+
+- id: circadian
+  title: Circadian rhythms and reward
+  short: Does reward fail to "power down" in the evening in bipolar disorder?
+  summary: >-
+    Evolutionary accounts suggest that reward pursuit should peak during the day and
+    power down ahead of rest. We are testing whether this evening power-down fails in
+    bipolar disorder, a question that could bring together the two leading accounts of
+    the condition: reward dysregulation and circadian disruption. A multisite study
+    pairs our smartphone measures with evening fMRI, actigraphy and sleep diaries, and a
+    trial led by Sheri Johnson tests time-restricted eating as an adjunctive treatment.
+  methods: [Ambulatory phenotyping, Evening fMRI, Actigraphy]
+  studies: [CIRCUIT-BD (funded by BD², co-led with Lance Kriegsfeld), Time-restricted eating trial (Wellcome)]
+  preregs:
+    - { label: "Time-restricted eating trial protocol (BMC Psychiatry)", url: "https://link.springer.com/article/10.1186/s12888-024-05790-4", with: "Sheri Johnson (lead)" }
+  collaborators: [Lance Kriegsfeld (UC Berkeley), Sheri Johnson (UC Berkeley), Greg Murray (Swinburne), Robin Nusslock (Northwestern)]
+
+- id: anergia
+  title: Anergia and energy regulation in depression
+  short: Why does goal-directed behaviour falter in depression?
+  summary: >-
+    Depression research has focused mainly on reward. We propose that anergia, an
+    oversensitivity to effort arising from altered inference about the body's energy
+    budget, is an under-recognised driver. Funded by a Wellcome Mental Health Award,
+    our human programme combines a new reward–effort task with 7T fMRI of the anterior
+    hippocampus and ventral striatum, and pairs smartphone check-ins with continuous
+    glucose monitoring. We will test whether this circuit predicts response to
+    behavioural activation, and develop effort-focused interventions alongside
+    partners working in rodent models.
+  methods: [7T fMRI, Effort-based decision-making, Continuous glucose monitoring, EMA]
+  studies: [Wellcome Mental Health Award, co-led with Marco Pignatelli]
+  collaborators: [Marco Pignatelli (Washington University in St. Louis), Jon Roiser (UCL), Michelle Craske (UCLA), Federica Lucantonio]
+
+- id: therapy-brain
+  title: Psychological therapy and the brain
+  short: How do talking therapies change threat and trauma processing?
+  summary: >-
+    Our earlier work showed that CBT for psychosis strengthens prefronto-limbic
+    connectivity when people process social threat, that these changes predict long-term
+    recovery, and that pre-treatment brain patterns can predict who benefits. We are now
+    testing, in a multisite randomised controlled trial, whether trauma-focused CBT
+    reorganises how trauma memories are represented in the amygdala and hippocampus,
+    and whether trauma recall carries an eye-movement signature that changes with therapy.
+  methods: [Longitudinal fMRI, Multivariate pattern analysis, fMRI eye tracking]
+  studies: [STAR trial]
+  preregs:
+    - { label: "Trauma-focused CBT for psychosis: trial fMRI study", url: "https://osf.io/vy6zp/", with: "Emmanuelle Peters, Richard Bentall, Rebecca Elliott" }
+    - { label: "Trauma-memory reactivation analysis", url: "https://osf.io/84fwq/", with: "Connor Macken, Richard Bentall, Emmanuelle Peters, Rebecca Elliott" }
+  collaborators: [Emmanuelle Peters (KCL), Richard Bentall (Sheffield), Rebecca Elliott (Manchester)]
+  papers:
+    - Mason, Peters, Williams & Kumari (2017). Brain connectivity changes occurring following cognitive behavioural therapy for psychosis predict long-term recovery. Translational Psychiatry.
+    - Mason, Peters, Dima, Williams & Kumari (2016). Cognitive behavioural therapy normalizes functional connectivity for social threat in psychosis. Schizophrenia Bulletin.
+    - Tolmeijer, Kumari, Peters, Williams & Mason (2018). Using fMRI and machine learning to predict symptom improvement following CBT for psychosis. NeuroImage Clinical.
+
+- id: causal-inference
+  title: Mood and causal inference
+  short: How does mood shape whether we credit or blame ourselves?
+  summary: >-
+    Attributional style, the tendency to credit or blame oneself for outcomes, is
+    well known in mood disorders but poorly specified. With Hayley Dorfman and Sam Gershman
+    we developed a model that treats it as causal inference biased by mood. Our
+    pre-registered fMRI work tests whether striatal prediction errors are gated by these
+    causal beliefs, whether mood shifts that gating, and whether the shift is amplified
+    in bipolar disorder.
+  methods: [Bayesian causal inference, Pre-registered fMRI]
+  preregs:
+    - { label: "Mood-biased causal inference fMRI", url: "https://osf.io/s26em/", with: "Hayley Dorfman, Sam Gershman" }
+  collaborators: [Hayley Dorfman, Sam Gershman (Harvard)]
