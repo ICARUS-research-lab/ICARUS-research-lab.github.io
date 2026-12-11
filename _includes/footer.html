@@ -1,0 +1,31 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-title">ICARUS</p>
+      <p>{{ site.long_title }}</p>
+      <p class="muted">{% for line in site.address %}{{ line }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
+    </div>
+    <div>
+      <p class="footer-title">Contact</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p><a href="https://github.com/{{ site.github_org }}">GitHub</a></p>
+    </div>
+    <div>
+      <p class="footer-title">Part of</p>
+      <p>UCL Department of Clinical, Educational and Health Psychology<br>
+      UCL Department of Imaging Neuroscience<br>
+      Max Planck UCL Centre for Computational Psychiatry and Ageing Research</p>
+    </div>
+  </div>
+  <div class="wrap footer-base muted">© {{ site.time | date: "%Y" }} ICARUS, University College London</div>
+</footer>
+<script>
+  (function () {
+    var b = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    if (!b || !n) return;
+    b.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>

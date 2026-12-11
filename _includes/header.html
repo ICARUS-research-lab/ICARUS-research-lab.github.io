@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="ICARUS home">
+      <img src="{{ '/assets/img/icarus-mark.svg' | relative_url }}" alt="" width="34" height="34">
+      <span class="brand-text"><strong>ICARUS</strong><span class="brand-sub">Clinical-Computational Affective Research</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
+      {% for item in site.nav %}
+        {% assign item_url = item.url | relative_url %}
+        <a href="{{ item_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

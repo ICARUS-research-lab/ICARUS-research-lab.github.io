@@ -1,0 +1,60 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Publications</p>
+    <h1>What we've published</h1>
+    <p class="lede">A few selected papers, then the full list, which updates automatically. Lab members' names are in bold.</p>
+  </div>
+</section>
+
+<div class="wrap page-body">
+  <section class="selected">
+    <h2>Selected papers</h2>
+    <ol class="pub-items">
+      {% for p in site.data.publications.selected %}
+      <li class="pub">
+        <p class="pub-title" data-sel-title="{{ p.title | escape }}">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+        <p class="pub-authors">{{ p.authors }}</p>
+        <p class="pub-meta"><em>{{ p.venue }}</em>, {{ p.year }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="all-pubs">
+    <div class="pub-toolbar">
+      <h2>All publications</h2>
+      <div class="pub-controls">
+        <label class="visually-hidden" for="pub-search">Search publications</label>
+        <input id="pub-search" type="search" placeholder="Search title, author, journal, year">
+        <div class="seg" role="group" aria-label="Filter">
+          <button data-pub-filter="all" aria-pressed="true">All</button>
+          <button data-pub-filter="article" aria-pressed="false">Journal articles</button>
+          <button data-pub-filter="preprint" aria-pressed="false">Preprints</button>
+        </div>
+      </div>
+    </div>
+    <p id="pub-status" class="muted" aria-live="polite">Loading publications…</p>
+    <div id="pub-list"><noscript><p>Turn on JavaScript to see the full list{% if site.publications.scholar_url != "" and site.publications.scholar_url %}, or see <a href="{{ site.publications.scholar_url }}">Google Scholar</a>{% endif %}.</p></noscript></div>
+    {% if site.publications.scholar_url != "" and site.publications.scholar_url %}<p class="muted">Also on <a href="{{ site.publications.scholar_url }}">Google Scholar</a>.</p>{% endif %}
+  </section>
+</div>
+
+{% assign member_names = site.members | map: "name" %}
+<script type="application/json" id="pub-config">
+{
+  "openalex_author_ids": {{ site.publications.openalex_author_ids | jsonify }},
+  "orcid": {{ site.publications.orcid | jsonify }},
+  "mailto": {{ site.publications.mailto | jsonify }},
+  "from_year": {{ site.publications.from_year | jsonify }},
+  "members": {{ member_names | jsonify }},
+  "selected": {{ site.data.publications.selected | jsonify }},
+  "extra": {{ site.data.publications.extra | jsonify }},
+  "hide": {{ site.data.publications.hide | jsonify }}
+}
+</script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}"></script>

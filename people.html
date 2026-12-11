@@ -1,0 +1,48 @@
+---
+layout: default
+title: People
+permalink: /people/
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">People</p>
+    <h1>The team</h1>
+    <p class="lede">Clinicians, computational neuroscientists and students working across UCL and our partner labs.</p>
+  </div>
+</section>
+
+<div class="wrap page-body">
+  {% assign current = site.members | where_exp: "m", "m.alumni != true" %}
+  {% for g in site.member_groups %}
+    {% assign people = current | where: "group", g.id | sort: "name" %}
+    {% if people.size > 0 %}
+    <section class="people-group">
+      <h2>{{ g.label }}</h2>
+      <div class="people-grid">
+        {% for m in people %}{% include member-card.html member=m %}{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  {% endfor %}
+
+  {% assign alumni = site.members | where: "alumni", true | sort: "name" %}
+  {% if alumni.size > 0 %}
+  <section class="people-group">
+    <h2>Alumni</h2>
+    <div class="people-grid people-grid-sm">
+      {% for m in alumni %}{% include member-card.html member=m %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if site.data.alumni.size > 0 %}
+  <section class="people-group">
+    {% unless alumni.size > 0 %}<h2>Alumni</h2>{% endunless %}
+    <ul class="alumni-list">
+      {% for a in site.data.alumni %}<li><strong>{{ a.name }}</strong><span>{{ a.role }}{% if a.now %} · now {{ a.now }}{% endif %}</span>{% if a.project %}<span class="alumni-project">{{ a.project }}</span>{% endif %}{% if a.paper_url %}<a class="alumni-paper" href="{{ a.paper_url }}">{{ a.paper | default: "Paper" }}</a>{% endif %}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <p class="muted small">Lab members: to add or update your profile, see <a href="https://github.com/{{ site.github_org }}/{{ site.github_org }}.github.io#adding-yourself-to-the-people-page">these instructions</a>.</p>
+</div>

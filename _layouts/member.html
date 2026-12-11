@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign m = page %}
+<section class="page-head">
+  <div class="wrap member-head">
+    <div class="avatar avatar-lg">
+      {% if m.photo %}
+        <img src="{{ m.photo | prepend: '/assets/img/people/' | relative_url }}" alt="Photo of {{ m.name }}">
+      {% else %}
+        {% assign parts = m.name | split: " " %}
+        <span>{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+      {% endif %}
+    </div>
+    <div>
+      <p class="kicker"><a href="{{ '/people/' | relative_url }}">People</a></p>
+      <h1>{{ m.name }}</h1>
+      <p class="lede">{{ m.role }}</p>
+      {% if m.alumni and m.now %}<p class="muted">Now: {{ m.now }}</p>{% endif %}
+      <ul class="link-row">
+        {% if m.email %}<li><a href="mailto:{{ m.email }}">Email</a></li>{% endif %}
+        {% if m.ucl_profile %}<li><a href="{{ m.ucl_profile }}">UCL profile</a></li>{% endif %}
+        {% if m.website %}<li><a href="{{ m.website }}">{{ m.website_label | default: "Website" }}</a></li>{% endif %}
+        {% if m.orcid %}<li><a href="https://orcid.org/{{ m.orcid }}">ORCID</a></li>{% endif %}
+        {% if m.scholar %}<li><a href="{{ m.scholar }}">Google Scholar</a></li>{% endif %}
+        {% if m.github %}<li><a href="https://github.com/{{ m.github }}">GitHub</a></li>{% endif %}
+        {% if m.twitter %}<li><a href="https://x.com/{{ m.twitter }}">X (Twitter)</a></li>{% endif %}
+        {% if m.bluesky %}<li><a href="https://bsky.app/profile/{{ m.bluesky }}">Bluesky</a></li>{% endif %}
+        {% if m.linkedin %}<li><a href="{{ m.linkedin }}">LinkedIn</a></li>{% endif %}
+      </ul>
+    </div>
+  </div>
+</section>
+<div class="wrap narrow page-body prose">
+  {% if m.interests %}
+  <p class="tags">{% for t in m.interests %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+  {% endif %}
+  {{ content }}
+</div>

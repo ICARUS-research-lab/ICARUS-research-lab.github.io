@@ -1,0 +1,62 @@
+---
+layout: default
+body_class: home
+---
+<section class="hero hero-image" style="--hero-img: url('{{ '/assets/img/icarus-hero.jpg' | relative_url }}'); --hero-img-sm: url('{{ '/assets/img/icarus-hero-960.jpg' | relative_url }}');">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="kicker">Integrated Clinical-Computational Affective Research Unit · UCL</p>
+      <h1>How moods bias the way we perceive, learn from and act on rewards.</h1>
+      <p class="lede">We model mood as part of how the brain learns about rewards. We test these models with fMRI and smartphone studies that follow people from moments to months. Our goal is to understand bipolar disorder, depression and trauma well enough to predict and improve treatment response.</p>
+      <p class="hero-actions">
+        <a class="btn" href="{{ '/research/' | relative_url }}">Our research</a>
+        <a class="btn btn-ghost" href="{{ '/join/' | relative_url }}">Join or take part</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Research themes</h2>
+      <a href="{{ '/research/' | relative_url }}">All research →</a>
+    </div>
+    <div class="theme-cards">
+      {% for t in site.data.projects %}
+      <a class="theme-card" href="{{ '/research/' | relative_url }}#{{ t.id }}">
+        <h3>{{ t.title }}</h3>
+        <p>{{ t.short }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap home-split">
+  <div>
+    <div class="section-head">
+      <h2>News</h2>
+      <a href="{{ '/news/' | relative_url }}">All news →</a>
+    </div>
+    <ol class="news-list compact">
+      {% for post in site.posts limit: 4 %}
+      <li>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        <div><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3></div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  <div>
+    <div class="section-head">
+      <h2>Methods</h2>
+    </div>
+    <ul class="method-list">
+      <li><strong>Computational modelling</strong>: reinforcement learning, Bayesian inference and hierarchical models of mood</li>
+      <li><strong>Neuroimaging</strong>: model-based 3T and 7T fMRI, multivariate pattern analysis</li>
+      <li><strong>Real-world measurement</strong>: smartphone games, ecological momentary assessment, actigraphy, continuous glucose monitoring</li>
+      <li><strong>Clinical trials</strong>: mechanisms of psychological therapies and medications</li>
+    </ul>
+  </div>
+</section>

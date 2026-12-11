@@ -1,0 +1,24 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">News</p>
+    <h1>Lab news</h1>
+  </div>
+</section>
+<div class="wrap narrow page-body">
+  <ol class="news-list">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      <div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+        {% if post.summary %}<p>{{ post.summary }}</p>{% else %}<p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

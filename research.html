@@ -1,0 +1,53 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Research</p>
+    <h1>From moments to months</h1>
+    <p class="lede">We build computational models of how mood and reward interact. Then we test them with 3T and 7T fMRI, and with smartphone tasks and check-ins that follow people through their daily lives. We aim to find the affective computations that go wrong in bipolar disorder, depression and trauma, and to use them to predict and improve how people respond to treatment.</p>
+  </div>
+</section>
+
+<div class="wrap page-body">
+  <nav class="theme-index" aria-label="Research themes">
+    {% for t in site.data.projects %}<a href="#{{ t.id }}">{{ t.title }}</a>{% endfor %}
+  </nav>
+
+  {% for t in site.data.projects %}
+  <article class="theme" id="{{ t.id }}">
+    <div class="theme-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</div>
+    <div class="theme-body">
+      <h2>{{ t.title }}</h2>
+      <p class="theme-short">{{ t.short }}</p>
+      <p>{{ t.summary }}</p>
+      {% if t.link %}<p><a href="{{ t.link }}">{{ t.link | remove: "https://" }}</a></p>{% endif %}
+      <dl class="theme-facts">
+        {% if t.methods %}<div><dt>Methods</dt><dd>{% for x in t.methods %}<span class="tag">{{ x }}</span>{% endfor %}</dd></div>{% endif %}
+        {% if t.studies %}<div><dt>Studies</dt><dd>{{ t.studies | join: " · " }}</dd></div>{% endif %}
+        {% if t.preregs %}<div><dt>Registered</dt><dd><ul class="prereg-list">{% for r in t.preregs %}<li><a href="{{ r.url }}">{{ r.label }}</a>{% if r.with %} <span class="muted">with {{ r.with }}</span>{% endif %}</li>{% endfor %}</ul></dd></div>{% endif %}
+        {% if t.collaborators %}<div><dt>With</dt><dd>{{ t.collaborators | join: " · " }}</dd></div>{% endif %}
+      </dl>
+      {% if t.papers %}
+      <details class="theme-papers">
+        <summary>Key papers</summary>
+        <ul>{% for p in t.papers %}<li>{{ p }}</li>{% endfor %}</ul>
+      </details>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+
+  <section class="funders">
+    <h2>Funding</h2>
+    <p>Our work is funded by Wellcome, the Medical Research Council, BD² (Breakthrough Discoveries for thriving with Bipolar Disorder), the National Institute for Health and Care Research, the Brain &amp; Behavior Research Foundation (NARSAD) and the Economic and Social Research Council.</p>
+  </section>
+
+  <aside class="callout">
+    <h2>The LIBRA clinic</h2>
+    <p>Our research connects directly to clinical practice. The LIBRA clinic (Linking Bipolar Interventions with Research), based in the UCL University Clinic, was founded in 2022 to bring together treatment and research in bipolar disorder, offering specialist assessment and evidence-informed psychological therapy.</p>
+    <p><a href="https://www.ucl.ac.uk/university-clinic/about-university-clinic/clinical-services/linking-bipolar-interventions-research-libra-clinic">About the LIBRA clinic →</a></p>
+  </aside>
+</div>

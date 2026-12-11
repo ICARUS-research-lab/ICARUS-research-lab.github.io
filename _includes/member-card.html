@@ -1,0 +1,16 @@
+{% assign m = include.member %}
+<a class="member-card" href="{{ m.url | relative_url }}">
+  <div class="avatar">
+    {% if m.photo %}
+      <img src="{{ m.photo | prepend: '/assets/img/people/' | relative_url }}" alt="Photo of {{ m.name }}" loading="lazy">
+    {% else %}
+      {% assign parts = m.name | split: " " %}
+      <span>{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+    {% endif %}
+  </div>
+  <div>
+    <p class="member-name">{{ m.name }}</p>
+    <p class="member-role">{{ m.role }}</p>
+    {% if m.alumni and m.now %}<p class="member-now">Now: {{ m.now }}</p>{% elsif m.interests %}<p class="member-now">{{ m.interests | join: " · " }}</p>{% endif %}
+  </div>
+</a>

@@ -1,0 +1,100 @@
+# ─────────────────────────────────────────────────────────────
+#  ICARUS lab website — main settings
+#  After editing this file, GitHub rebuilds the site in ~1 minute.
+# ─────────────────────────────────────────────────────────────
+
+title: ICARUS
+long_title: Integrated Clinical-Computational Affective Research Unit
+tagline: How moods bias the way we perceive, learn from and act on rewards.
+description: >-
+  ICARUS is Liam Mason's research group at University College London. We study how
+  mood biases reward processing, from moments to months, using computational
+  models, 3T and 7T fMRI and smartphone-based assessment in bipolar disorder,
+  depression and trauma.
+
+# If the repository is named ICARUS-research-lab.github.io, leave baseurl empty.
+# If you use any other repository name (e.g. "website"), set baseurl: "/website".
+url: "https://icarus-research-lab.github.io"
+baseurl: ""
+
+email: l.mason@ucl.ac.uk
+github_org: ICARUS-research-lab
+address:
+  - Department of Clinical, Educational and Health Psychology
+  - University College London
+  - 1–19 Torrington Place, London WC1E 7HB
+
+# ── Publications ─────────────────────────────────────────────
+# The publications page pulls the full list live from OpenAlex (a free, open
+# scholarly database — Google Scholar does not allow this). Fill in ONE of:
+#   openalex_author_id: find yourself at https://openalex.org, open your author
+#                       page, and copy the ID that starts with "A" (e.g. A5012345678).
+#                       You can list several IDs if OpenAlex split you into duplicates.
+#   orcid:              your ORCID iD, e.g. 0000-0002-1825-0097
+# Fine-tune the list (hide wrong matches, add in-press papers) in _data/publications.yml
+publications:
+  openalex_author_ids: []        # e.g. [A5012345678]
+  orcid: ""                      # e.g. "0000-0002-1825-0097"
+  mailto: l.mason@ucl.ac.uk      # OpenAlex asks for a contact address; it is not shown
+  from_year: 2010
+  scholar_url: "https://scholar.google.com/citations?user=2iG9vO8AAAAJ"
+
+# ── Team page groups (shown in this order) ───────────────────
+# Each person's file in _members/ sets  group:  to one of these ids.
+member_groups:
+  - id: pi
+    label: Principal investigator
+  - id: postdoc
+    label: Postdoctoral researchers
+  - id: clinfellow
+    label: Clinical research fellows
+  - id: phd
+    label: PhD students
+  - id: staff
+    label: Research assistants
+  - id: clinical
+    label: Clinical psychology trainees
+  - id: student
+    label: Master's and placement students
+  - id: visiting
+    label: Visiting researchers
+  - id: collaborator
+    label: Close collaborators
+
+nav:
+  - title: Research
+    url: /research/
+  - title: People
+    url: /people/
+  - title: Publications
+    url: /publications/
+  - title: News
+    url: /news/
+  - title: Join us
+    url: /join/
+
+# ── Jekyll internals (no need to edit) ───────────────────────
+collections:
+  members:
+    output: true
+    permalink: /people/:name/
+
+defaults:
+  - scope: { path: "", type: members }
+    values: { layout: member }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+permalink: /news/:year/:month/:title/
+markdown: kramdown
+timezone: Europe/London
+
+exclude:
+  - README.md
+  - MEMBER_TEMPLATE.md
+  - NEWS_TEMPLATE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
