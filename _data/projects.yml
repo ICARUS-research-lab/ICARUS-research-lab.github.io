@@ -106,12 +106,12 @@
   short: How does mood shape whether we credit or blame ourselves?
   summary: >-
     Attributional style, the tendency to credit or blame oneself for outcomes, is
-    well known in mood disorders but poorly specified. With Hayley Dorfman and Sam Gershman
+    well known in mood disorders but poorly specified. With Hayley Dorfman
     we developed a model that treats it as causal inference biased by mood. Our
     pre-registered fMRI work tests whether striatal prediction errors are gated by these
     causal beliefs, whether mood shifts that gating, and whether the shift is amplified
     in bipolar disorder.
   methods: [Bayesian causal inference, Pre-registered fMRI]
   preregs:
-    - { label: "Mood-biased causal inference fMRI", url: "https://osf.io/s26em/", with: "Hayley Dorfman, Sam Gershman" }
-  collaborators: [Hayley Dorfman, Sam Gershman (Harvard)]
+    - { label: "Mood-biased causal inference fMRI", url: "https://osf.io/s26em/", with: "Hayley Dorfman" }
+  collaborators: [Hayley Dorfman]
