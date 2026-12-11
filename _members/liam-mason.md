@@ -2,7 +2,7 @@
 name: Liam Mason
 role: Professor of Computational Clinical Psychology
 group: pi
-photo: liam-mason.jpg
+photo: ../liam-mason.jpg
 email: l.mason@ucl.ac.uk
 ucl_profile: https://profiles.ucl.ac.uk/61368-liam-mason
 website: https://www.mps-ucl-centre.mpg.de/person/104598
