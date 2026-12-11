@@ -18,7 +18,7 @@ This is the website of the Integrated Clinical-Computational Affective Research 
 
 You need a GitHub account, and Liam needs to have added you to the `ICARUS-research-lab` organisation or to this repository as a collaborator.
 
-1. **Upload your photo (optional).** Go to `assets/img/people/`, then **Add file → Upload files**. Use a square image of about 600×600 px, named `firstname-lastname.jpg`.
+1. **Upload your photo (optional).** Go to `assets/people/`, then **Add file → Upload files**. Use a square image of about 600×600 px, named `firstname-lastname.jpg`.
 2. **Create your profile.** Open `MEMBER_TEMPLATE.md` and copy its contents. Then go to the `_members` folder, choose **Add file → Create new file**, name it `firstname-lastname.md`, paste the template and fill it in. For `photo:`, enter just the file name, e.g. `firstname-lastname.jpg`.
 3. **Commit.** If you're asked to, choose "Create a new branch and start a pull request" so Liam can check your profile before it goes live.
 

@@ -2,7 +2,7 @@
 <a class="member-card" href="{{ m.url | relative_url }}">
   <div class="avatar">
     {% if m.photo %}
-      <img src="{{ m.photo | prepend: '/assets/img/people/' | relative_url }}" alt="Photo of {{ m.name }}" loading="lazy">
+      <img src="{{ m.photo | prepend: '/assets/people/' | relative_url }}" alt="Photo of {{ m.name }}" loading="lazy">
     {% else %}
       {% assign parts = m.name | split: " " %}
       <span>{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>

@@ -5,7 +5,7 @@
 name: Firstname Lastname
 role: PhD student                 # e.g. Postdoctoral Research Fellow, Research Assistant, MSc student
 group: phd                        # one of: pi, postdoc, clinfellow, phd, staff, clinical, student, visiting, collaborator
-photo:                            # e.g. firstname-lastname.jpg — upload a square photo to assets/img/people/
+photo:                            # e.g. firstname-lastname.jpg — upload a square photo to assets/people/
 email:
 ucl_profile:                      # full link to your UCL staff profile, if you have one
 website:                          # full link, https://...

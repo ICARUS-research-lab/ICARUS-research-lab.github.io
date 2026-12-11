@@ -6,7 +6,7 @@ layout: default
   <div class="wrap member-head">
     <div class="avatar avatar-lg">
       {% if m.photo %}
-        <img src="{{ m.photo | prepend: '/assets/img/people/' | relative_url }}" alt="Photo of {{ m.name }}">
+        <img src="{{ m.photo | prepend: '/assets/people/' | relative_url }}" alt="Photo of {{ m.name }}">
       {% else %}
         {% assign parts = m.name | split: " " %}
         <span>{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
