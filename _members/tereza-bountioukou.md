@@ -2,10 +2,10 @@
 name: Tereza Bountioukou
 role: PhD student
 group: phd
-photo:tereza-bountioukou.jpg
-email:tereza.bountioukou.22@ucl.ac.uk
+photo: tereza-bountioukou.jpg
+email: tereza.bountioukou.22@ucl.ac.uk
 website:
-orcid:0009-0007-9175-4690
+orcid: 0009-0007-9175-4690
 scholar:
 github:
 interests: [Mood and reward, fMRI, Energy and glucose monitoring]
