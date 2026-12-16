@@ -12,9 +12,9 @@ description: >-
   models, 3T and 7T fMRI and smartphone-based assessment in bipolar disorder,
   depression and trauma.
 
-# If the repository is named ICARUS-research-lab.github.io, leave baseurl empty.
+# The site is served at icaruslab.uk (custom domain set by the CNAME file). Leave baseurl empty.
 # If you use any other repository name (e.g. "website"), set baseurl: "/website".
-url: "https://icarus-research-lab.github.io"
+url: "https://icaruslab.uk"
 baseurl: ""
 
 email: l.mason@ucl.ac.uk
