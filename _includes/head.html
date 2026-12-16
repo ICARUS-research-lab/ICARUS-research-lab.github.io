@@ -6,6 +6,15 @@
 <meta property="og:title" content="{{ page_title }}">
 <meta property="og:description" content="{{ page.description | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="ICARUS lab, UCL">
+<meta property="og:image" content="{{ '/assets/img/icarus-hero-960.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if site.google_site_verification != "" and site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+{% if page.url == "/" %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ResearchOrganization","name":"ICARUS: Integrated Clinical-Computational Affective Research Unit","alternateName":"ICARUS lab","url":"{{ site.url }}","logo":"{{ '/assets/img/icarus-mark.svg' | absolute_url }}","description":{{ site.description | strip_newlines | jsonify }},"parentOrganization":{"@type":"CollegeOrUniversity","name":"University College London","url":"https://www.ucl.ac.uk"},"founder":{"@type":"Person","name":"Liam Mason","jobTitle":"Professor of Computational Clinical Psychology","url":"{{ '/people/liam-mason/' | absolute_url }}","sameAs":["https://profiles.ucl.ac.uk/61368-liam-mason","https://scholar.google.com/citations?user=2iG9vO8AAAAJ"]},"email":"{{ site.email }}","knowsAbout":["bipolar disorder","depression","computational psychiatry","mood","reward learning","fMRI","ecological momentary assessment"]}
+</script>{% endif %}
 <link rel="icon" href="{{ '/assets/img/icarus-mark.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

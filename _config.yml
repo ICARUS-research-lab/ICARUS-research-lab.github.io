@@ -75,7 +75,15 @@ nav:
   - title: Join us
     url: /join/
 
+# ── Search engines ──────────────────────────────────────────
+# Paste the code Google Search Console gives you for the "HTML tag" method
+# (just the content="..." part), then click Verify in Search Console.
+google_site_verification: ""
+
 # ── Jekyll internals (no need to edit) ───────────────────────
+plugins:
+  - jekyll-sitemap
+
 collections:
   members:
     output: true
